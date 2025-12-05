@@ -1,0 +1,31 @@
+# Dockerized Python + PostgreSQL App
+
+## 1. Project Overview
+
+This project demonstrates how to:
+
+1. Create a simple **Python application**.
+2. **Dockerize** the app using a `Dockerfile`.
+3. Create a **custom Docker network**.
+4. Run a **PostgreSQL** database container.
+5. Connect the Python app container to PostgreSQL.
+6. Create a table, insert multiple rows, and display them.
+7. View the data using both Python and direct SQL commands.
+
+This can be used as a beginner DevOps / Docker mini-project.
+
+---
+
+## 2. Tech Stack
+
+- **Docker Desktop** (Windows)
+- **Python 3.10 (Docker image: `python:3.10-slim`)**
+- **PostgreSQL (Docker image: `postgres`)**
+- **psycopg2-binary** (Python PostgreSQL driver)
+- **VS Code** (for editing files and running terminal commands)
+
+---
+
+## 3. Folder Structure
+
+Project folder: `mydockerapp`
